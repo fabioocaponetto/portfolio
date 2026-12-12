@@ -1,0 +1,756 @@
+{
+  "progetti": [
+    {
+      "archiviato": false,
+      "titolo": "SULLE ONDE SBAGLIATE",
+      "slug": "sulle-onde-sbagliate",
+      "anno": 2024,
+      "descrizione": "Mostra interattiva site-specific",
+      "ambito": "exhibit",
+      "anteprima": "img/sulle-onde-sbagliate.webp",
+      "sottotitolo": "ESPERIENZA INTERATTIVA CHE INTENDE STIMOLARE UN DIALOGO CRITICO SULL'ABBONDANZA DELLE INFORMAZIONI DIGITALI",
+      "link": "",
+      "crediti": "FABIO CAPONETTO - FRANCESCO LODOVICI - AMELIA MESSINA\nEXHIBIT DESIGN LAB [2024] - INTERACTION AND EXPERIENCE DESIGN\nUNIVERSITÀ DEGLI STUDI DELLA REPUBBLICA DI SAN MARINO",
+      "colore": "#1a2b25",
+      "colore_testo": "#ffffff",
+      "copertina": "img/dettagli/sulleondesbagliate/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "SULLE ONDE SBAGLIATE è un’esperienza interattiva progettata per stimolare una riflessione critica sull’eccesso di informazioni che ci sommergono ogni giorno. Attraverso interazioni immersive e un design consapevole, il progetto invita l’utente a fermarsi, osservare e interrogarsi sul ruolo che i flussi digitali giocano nella nostra percezione del mondo. Un’occasione per dare forma e consapevolezza al caos informativo contemporaneo."
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/citazionepapa.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/concept.mp4",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/modello3d.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/foto.mp4",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/exhibit.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/entrata1.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/entrata2.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/sulleondesbagliate/game.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/manifesto.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/interazione1.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/sulleondesbagliate/installazione.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/vista villa.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/uscita villa.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/experience journey.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/sulleondesbagliate/teaser.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/comunicazione2.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/comunicazione1.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/sulleondesbagliate/allestimento.webp",
+          "alt": "",
+          "attaccata": false
+        }
+      ]
+    },
+    {
+      "archiviato": false,
+      "titolo": "MADELEINE",
+      "slug": "madeleine",
+      "anno": 2024,
+      "descrizione": "Aromaterapia per Alzheimer",
+      "ambito": "product",
+      "anteprima": "img/madeleine.webp",
+      "sottotitolo": "KIT CHE HA LO SCOPO DI RENDERE MENO STRESSANTE IL MOMENTO DOCCIA PER I PAZIENTI MALATI DI ALZHEIMER",
+      "link": "",
+      "crediti": "FABIO CAPONETTO - GIULIA COSTANTINI - ANDREA MANNINO - EDOARDO OLIVA\nPRODUCT DESIGN LAB [2024] - INTERACTION AND EXPERIENCE DESIGN\nUNIVERSITY OF THE REPUBLIC OF SAN MARINO",
+      "colore": "#c97630",
+      "colore_testo": "#ffffff",
+      "copertina": "img/dettagli/madeleine/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "MADELEINE è un kit pensato per rendere l’esperienza della doccia più serena e confortevole per persone con Alzheimer. Attraverso un approccio di product & interaction-design, il progetto mira a combinare usabilità, delicatezza e supporto emotivo, offrendo una soluzione che accompagni la persona e allevi l’ansia legata alla cura quotidiana. Un’idea progettuale che coniuga sensibilità, funzionalità e dignità, con l’obiettivo di restituire autonomia e tranquillità in uno dei gesti più intimi della vita quotidiana."
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/foto1.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/aromaterapia.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/obbiettivi.mp4",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/sketch.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/spiegazione.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/userjourney.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/madeleine/mockup.mp4",
+          "attaccata": true,
+          "controlli": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/posizionamento.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/dispenser1.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/dispenser2.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/cassa1.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/cassa2.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/esplosi.mp4",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/arduino.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/prototipo.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/madeleine/render.webp",
+          "alt": "",
+          "attaccata": true
+        }
+      ]
+    },
+    {
+      "archiviato": false,
+      "titolo": "RESONANCE",
+      "slug": "resonance",
+      "anno": 2023,
+      "descrizione": "Identità visiva per Festival",
+      "ambito": "digital",
+      "anteprima": "img/resonance.webp",
+      "sottotitolo": "MEDIA AND VISUAL IDENTITY PER FESTIVAL DI MUSICA ELETTRONICA",
+      "link": "",
+      "crediti": "FABIO CAPONETTO - EDOARDO OLIVA\nMEDIA DESIGN LAB [2023] - INTERACTION AND EXPERIENCE DESIGN\nUNIVERSITÀ DEGLI STUDI DELLA REPUBBLICA DI SAN MARINO",
+      "colore": "#000000",
+      "colore_testo": "#e3e4e6",
+      "copertina": "img/dettagli/resonance/manifesti.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "RESONANCE è un’esperienza visiva e sonora pensata come media e visual identity per un festival di musica elettronica: un progetto in cui immagine, suono e interazione si fondono per restituire l’atmosfera emotiva e immersiva dell’evento. Una visione che trasforma contenuti statici in un racconto dinamico, capace di risuonare con il pubblico."
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/resonance/definizione.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/resonance/luoghi.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/resonance/slide_trailer.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/resonance/tipografia.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/resonance/vario_logo.mp4",
+          "attaccata": false,
+          "controlli": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/resonance/rocce.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/resonance/manifesto_digitale.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/resonance/pieghevole.mp4",
+          "attaccata": false,
+          "controlli": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/resonance/lanyard.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/resonance/biglietti.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/resonance/chiusura.mp4",
+          "attaccata": false,
+          "controlli": true
+        }
+      ]
+    },
+    {
+      "archiviato": false,
+      "titolo": "ONE MORE DEE",
+      "slug": "one-more-dee",
+      "anno": 2023,
+      "descrizione": "Stampa 3D su tessuto",
+      "ambito": "product",
+      "anteprima": "img/one-more-dee.webp",
+      "sottotitolo": "RICERCA E SPERIMENTAZIONE DI NUOVI TESSUTI TRAMITE LA STAMPA 3D SU TESSUTI ELASTICIZZATI",
+      "link": "",
+      "crediti": "FABIO CAPONETTO\nTESI DI LAUREA IN DISEGNO INDUSTRIALE [2023]",
+      "colore": "#aeafaa",
+      "colore_testo": "#f7f7f7",
+      "copertina": "img/dettagli/onemoredee/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "ONE MORE DEE nasce come ricerca e sperimentazione dedicata allo sviluppo di nuovi tessuti, ottenuti tramite stampa 3D su materiali elasticizzati. Come progetto di laurea in Disegno Industriale, mira a esplorare le possibilità offerte dalle tecnologie additive per immaginare tessuti innovativi, capaci di combinare flessibilità, comfort e nuove potenzialità materiche."
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee2.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/book.mp4",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee3.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee4.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee6.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee7.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee8.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee9.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/onemoredee/onemoredee10.webp",
+          "alt": "",
+          "attaccata": false
+        }
+      ]
+    },
+    {
+      "archiviato": false,
+      "titolo": "SYNTHESI",
+      "slug": "synthesi",
+      "anno": 2024,
+      "descrizione": "Installazione interattiva",
+      "ambito": "exhibit",
+      "anteprima": "img/synthesi.webp",
+      "sottotitolo": "UN'ESPERIENZA DI REALTÀ ACUSTICA AUMENTATA CHE RACCONTA CONTENUTI PROPRI DI UN LUOGO",
+      "link": "",
+      "crediti": "FABIO CAPONETTO - GIULIA COSTANTINI - MARTA GULINO - GAIA ZUCCARO\nDESIGN CULTURES [2024] - INTERACTION AND EXPERIENCE DESIGN\nUNIVERSITÀ DEGLI STUDI DELLA REPUBBLICA DI SAN MARINO",
+      "colore": "#6ae481",
+      "colore_testo": "#36322f",
+      "copertina": "img/dettagli/synthesi/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "SYNTHESI è un’esperienza di realtà acustica aumentata pensata per restituire l’identità sonora di un luogo. Attraverso interazione, audio e design esperienziale, il progetto invita l’utente a immergersi nell’ambiente e percepire suoni come portatori di memoria, atmosfera e significato. Un approccio sensoriale e immersivo che trasforma l’esplorazione dello spazio in un gesto di ascolto consapevole e riscoperta ambientale."
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/synthesi/synthesi_video.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/synthesi/synthesi2.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/synthesi/synthesi3.webp",
+          "alt": "",
+          "attaccata": true
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/synthesi/programmi.mp4",
+          "attaccata": false,
+          "controlli": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/synthesi/sito.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/synthesi/synthesi6.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/synthesi/pad_dati.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/synthesi/synthesi7.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/synthesi/dati_carotaggio.mp4",
+          "attaccata": false,
+          "controlli": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/synthesi/synthesi8.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/synthesi/video_sonificazione.mp4",
+          "attaccata": false,
+          "controlli": true
+        }
+      ]
+    },
+    {
+      "archiviato": false,
+      "titolo": "ACQUE RISORGIVE",
+      "slug": "acque-risorgive",
+      "anno": 2025,
+      "descrizione": "Data visualization e sito web",
+      "ambito": "digital",
+      "anteprima": "img/acque-risorgive.webp",
+      "sottotitolo": "WEB APP CHE SPIEGA IL LAVORO DEL CONSORZIO DELLE ACQUE RISORGIVE TRAMITE LA DATA-VIZ",
+      "link": "https://fabioocaponetto.github.io/guida-acque-risorgive/",
+      "crediti": "FABIO CAPONETTO\nINFORMATION DESIGN LAB [2025] - INTERACTION AND EXPERIENCE DESIGN\nUNIVERSITÀ DEGLI STUDI DELLA REPUBBLICA DI SAN MARINO",
+      "colore": "#e0e73f",
+      "colore_testo": "#000000",
+      "copertina": "img/dettagli/acquerisorgive/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "Il sito valorizza il lavoro del Consorzio di Bonifica Acque Risorgive, attivo nel Veneto per la sicurezza idraulica e la tutela ambientale. L’obiettivo è offrire una panoramica chiara delle attività svolte, evidenziando l’impatto positivo sulla biodiversità.\n\nOltre ai testi, il sito include visualizzazioni e immagini satellitari (Google Earth) che mostrano l’evoluzione del territorio prima e dopo gli interventi di riqualificazione. Le aree rinaturalizzate ospitano oggi numerose specie, documentate anche grazie ai cittadini tramite la piattaforma iNaturalist.\n\nBasato sulla “Guida alle oasi naturalistiche” (2018) e sul “Bilancio Ambientale” (2024), il sito propone contenuti divulgativi e interattivi, pensati per informare, incuriosire e stimolare una maggiore consapevolezza ambientale."
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/acquerisorgive/trailer.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/palude.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/acque-risorgive1.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/acque-risorgive2.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/puntatore.mp4",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/acque-risorgive3.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/acque-risorgive4.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/acque-risorgive5.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/acquerisorgive/acque-risorgive6.webp",
+          "alt": "",
+          "attaccata": false
+        }
+      ]
+    },
+    {
+      "archiviato": true,
+      "titolo": "PRATO L'È BELLINA",
+      "slug": "prato",
+      "anno": 2022,
+      "descrizione": "Grafica e illustrazione",
+      "ambito": "digital",
+      "anteprima": "img/prato.webp",
+      "sottotitolo": "POSTER ILLUSTRATIVI CHE RACCONTANO I LUOGHI SIMBOLO DELLA CITTÀ DI PRATO",
+      "link": "",
+      "crediti": "FABIO CAPONETTO\nPROGETTO PERSONALE [2022]",
+      "colore": "#0c65af",
+      "colore_testo": "#ffffff",
+      "copertina": "img/dettagli/prato/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "PRATO L'È BELLINA è una serie di poster illustrativi che raccontano con i luoghi simbolo della città di Prato. Un progetto personale in cui ogni illustrazione diventa un omaggio visivo alla memoria collettiva: un invito a riscoprire l’identità di una città attraverso immagini capaci di evocare senso di appartenenza, storia e bellezza quotidiana."
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato2.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato3.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato4.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato5.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato6.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato7.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/prato/prato8.webp",
+          "alt": "",
+          "attaccata": false
+        }
+      ]
+    },
+    {
+      "archiviato": false,
+      "titolo": "SPAZI INDECISI",
+      "slug": "spazi-indecisi",
+      "anno": 2024,
+      "descrizione": "Allestimento mostra",
+      "ambito": "exhibit",
+      "anteprima": "img/spazi-indecisi.webp",
+      "sottotitolo": "ALLESTIMENTO MOSTRA E COMUNICAZIONE PER L'EVENTO GEOGRAFIE RIZOMATICHE E LIMINALI DELL'ASSOCIAZIONE SPAZI INDECISI",
+      "link": "",
+      "crediti": "ALLESTIMENTO E COMUNICAZIONE: FABIO CAPONETTO - GIULIA COSTANTINI\nAIUTO-ALLESTIMENTO: GLI STUDENTI DEL CORSO DI INTERACTION AND EXPERIENCE DESIGN [2024]\nUNIVERSITÀ DEGLI STUDI DELLA REPUBBLICA DI SAN MARINO",
+      "colore": "#000000",
+      "colore_testo": "#ff5c00",
+      "copertina": "img/dettagli/spaziindecisi/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "SPAZI INDECISI è un progetto di allestimento e comunicazione concepito per l’evento “Geografie rizomatiche e liminali”: un’operazione di design che cerca di rendere visibili e significative le aree marginali, dismesse o dimenticate, restituendo loro valore come spazi di memoria, identità e rigenerazione urbana. Attraverso un approccio visivo, spaziale e narrativo, il progetto invita a riscoprire la densità emotiva e sociale di luoghi in transizione, proponendo nuove visioni per territori sospesi tra passato e futuro. Un tentativo di trasformare lo “spazio indeciso” in occasione collettiva di riflessione, riscoperta e partecipazione."
+        },
+        {
+          "tipo": "vimeo",
+          "id": "1084627854",
+          "titolo": "Unirsm mostra Spazi Indecisi"
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/spaziindecisi/EXH_mostra_.mp4",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/spaziindecisi/foto.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/spaziindecisi/video2.mp4",
+          "attaccata": false,
+          "controlli": true
+        }
+      ]
+    },
+    {
+      "archiviato": true,
+      "titolo": "GENERATED RINGS",
+      "slug": "calendar",
+      "anno": 2025,
+      "descrizione": "Calendario interattivo",
+      "ambito": "digital",
+      "anteprima": "img/calendar.webp",
+      "sottotitolo": "CALENDARIO INTERATTIVO CHE UTILIZZA L'AI PER GENERARE ANELLI UNICI PER OGNI UTENTE",
+      "link": "https://utegroup.github.io/calendar-2026/",
+      "crediti": "FABIO CAPONETTO\nUTE PROGETTI [2025]",
+      "colore": "#481570",
+      "colore_testo": "#ffffff",
+      "copertina": "img/dettagli/calendar/copertina.mp4",
+      "contenuti": [
+        {
+          "tipo": "testo",
+          "testo": "GENERATED RINGS è un calendario interattivo realizzato per UTE Progetti. Il calendario utilizza 12 cerchi generati con l’AI, riusati all’interno di una webapp interattiva che interpola i dati dell’utente a partire dalla sua data di nascita. Ogni numero diventa così una variabile che controlla il cambiamento visivo di ciascun cerchio e delle loro combinazioni. In questo modo ogni utente può generare il proprio anello personale, unico e irripetibile."
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/calendar/cerchi.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/calendar/calendario.mp4",
+          "attaccata": false,
+          "controlli": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/calendar/calendar.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/calendar/mese.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/calendar/dett.webp",
+          "alt": "",
+          "attaccata": false
+        },
+        {
+          "tipo": "video",
+          "file": "img/dettagli/calendar/genera.mp4",
+          "attaccata": false,
+          "controlli": true
+        },
+        {
+          "tipo": "immagine",
+          "file": "img/dettagli/calendar/cerchi_gen.webp",
+          "alt": "",
+          "attaccata": false
+        }
+      ]
+    }
+  ]
+}

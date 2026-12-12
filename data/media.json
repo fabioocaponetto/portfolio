@@ -1,0 +1,729 @@
+{
+ "img/IMG_0401.webp": {
+  "w": 1620,
+  "h": 1080,
+  "peso": 653022
+ },
+ "img/IMG_0401_col.webp": {
+  "w": 1620,
+  "h": 1080,
+  "peso": 141622
+ },
+ "img/acque-risorgive.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 11702
+ },
+ "img/calendar.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 16090
+ },
+ "img/dettagli/acquerisorgive/acque-risorgive1.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 109560
+ },
+ "img/dettagli/acquerisorgive/acque-risorgive2.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 73080
+ },
+ "img/dettagli/acquerisorgive/acque-risorgive3.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 129136
+ },
+ "img/dettagli/acquerisorgive/acque-risorgive4.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 34682
+ },
+ "img/dettagli/acquerisorgive/acque-risorgive5.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 130770
+ },
+ "img/dettagli/acquerisorgive/acque-risorgive6.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 111344
+ },
+ "img/dettagli/acquerisorgive/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/acquerisorgive/copertina.poster.webp",
+  "peso": 1974958
+ },
+ "img/dettagli/acquerisorgive/palude.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 420110
+ },
+ "img/dettagli/acquerisorgive/puntatore.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/acquerisorgive/puntatore.poster.webp",
+  "peso": 991988
+ },
+ "img/dettagli/acquerisorgive/trailer.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/acquerisorgive/trailer.poster.webp",
+  "peso": 13775351
+ },
+ "img/dettagli/calendar/calendar.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 39394
+ },
+ "img/dettagli/calendar/calendario.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/calendar/calendario.poster.webp",
+  "peso": 1495762
+ },
+ "img/dettagli/calendar/cerchi.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 86006
+ },
+ "img/dettagli/calendar/cerchi_gen.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 53202
+ },
+ "img/dettagli/calendar/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/calendar/copertina.poster.webp",
+  "peso": 1736346
+ },
+ "img/dettagli/calendar/dett.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 50132
+ },
+ "img/dettagli/calendar/genera.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/calendar/genera.poster.webp",
+  "peso": 791894
+ },
+ "img/dettagli/calendar/mese.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 55284
+ },
+ "img/dettagli/madeleine/arduino.webp": {
+  "w": 1920,
+  "h": 434,
+  "peso": 113128
+ },
+ "img/dettagli/madeleine/aromaterapia.webp": {
+  "w": 1920,
+  "h": 470,
+  "peso": 41622
+ },
+ "img/dettagli/madeleine/cassa1.webp": {
+  "w": 1920,
+  "h": 1010,
+  "peso": 53534
+ },
+ "img/dettagli/madeleine/cassa2.webp": {
+  "w": 1920,
+  "h": 708,
+  "peso": 12746
+ },
+ "img/dettagli/madeleine/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/madeleine/copertina.poster.webp",
+  "peso": 1012711
+ },
+ "img/dettagli/madeleine/dispenser1.webp": {
+  "w": 1920,
+  "h": 986,
+  "peso": 47830
+ },
+ "img/dettagli/madeleine/dispenser2.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 24262
+ },
+ "img/dettagli/madeleine/esplosi.mp4": {
+  "w": 1600,
+  "h": 764,
+  "poster": "img/dettagli/madeleine/esplosi.poster.webp",
+  "peso": 176955
+ },
+ "img/dettagli/madeleine/foto1.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 16524
+ },
+ "img/dettagli/madeleine/manuale.mp4": {
+  "w": 960,
+  "h": 850,
+  "poster": "img/dettagli/madeleine/manuale.poster.webp",
+  "peso": 531388
+ },
+ "img/dettagli/madeleine/mockup.mp4": {
+  "w": 1600,
+  "h": 708,
+  "poster": "img/dettagli/madeleine/mockup.poster.webp",
+  "peso": 818170
+ },
+ "img/dettagli/madeleine/obbiettivi.mp4": {
+  "w": 1600,
+  "h": 708,
+  "poster": "img/dettagli/madeleine/obbiettivi.poster.webp",
+  "peso": 373442
+ },
+ "img/dettagli/madeleine/posizionamento.webp": {
+  "w": 1920,
+  "h": 856,
+  "peso": 46722
+ },
+ "img/dettagli/madeleine/prototipo.webp": {
+  "w": 1920,
+  "h": 1845,
+  "peso": 215008
+ },
+ "img/dettagli/madeleine/render.webp": {
+  "w": 1920,
+  "h": 2075,
+  "peso": 390890
+ },
+ "img/dettagli/madeleine/sketch.webp": {
+  "w": 1920,
+  "h": 567,
+  "peso": 23744
+ },
+ "img/dettagli/madeleine/spiegazione.webp": {
+  "w": 1920,
+  "h": 930,
+  "peso": 54756
+ },
+ "img/dettagli/madeleine/userjourney manuale.mp4": {
+  "w": 960,
+  "h": 850,
+  "poster": "img/dettagli/madeleine/userjourney manuale.poster.webp",
+  "peso": 102968
+ },
+ "img/dettagli/madeleine/userjourney.webp": {
+  "w": 1920,
+  "h": 332,
+  "peso": 19420
+ },
+ "img/dettagli/onemoredee/book.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/onemoredee/book.poster.webp",
+  "peso": 2831538
+ },
+ "img/dettagli/onemoredee/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/onemoredee/copertina.poster.webp",
+  "peso": 1851771
+ },
+ "img/dettagli/onemoredee/onemoredee.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 205696
+ },
+ "img/dettagli/onemoredee/onemoredee10.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 147704
+ },
+ "img/dettagli/onemoredee/onemoredee11.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 235462
+ },
+ "img/dettagli/onemoredee/onemoredee12.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 121238
+ },
+ "img/dettagli/onemoredee/onemoredee2.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 52124
+ },
+ "img/dettagli/onemoredee/onemoredee3.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 54672
+ },
+ "img/dettagli/onemoredee/onemoredee4.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 68054
+ },
+ "img/dettagli/onemoredee/onemoredee6.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 148874
+ },
+ "img/dettagli/onemoredee/onemoredee7.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 290258
+ },
+ "img/dettagli/onemoredee/onemoredee8.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 292360
+ },
+ "img/dettagli/onemoredee/onemoredee9.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 340470
+ },
+ "img/dettagli/prato/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/prato/copertina.poster.webp",
+  "peso": 892284
+ },
+ "img/dettagli/prato/prato.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 82970
+ },
+ "img/dettagli/prato/prato2.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 223966
+ },
+ "img/dettagli/prato/prato3.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 41960
+ },
+ "img/dettagli/prato/prato4.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 89804
+ },
+ "img/dettagli/prato/prato5.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 26754
+ },
+ "img/dettagli/prato/prato6.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 210886
+ },
+ "img/dettagli/prato/prato7.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 13562
+ },
+ "img/dettagli/prato/prato8.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 316998
+ },
+ "img/dettagli/resonance/biglietti.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 63250
+ },
+ "img/dettagli/resonance/chiusura.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/resonance/chiusura.poster.webp",
+  "peso": 1723653
+ },
+ "img/dettagli/resonance/definizione.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 38094
+ },
+ "img/dettagli/resonance/lanyard.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 52286
+ },
+ "img/dettagli/resonance/luoghi.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 137460
+ },
+ "img/dettagli/resonance/manifesti.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/resonance/manifesti.poster.webp",
+  "peso": 306777
+ },
+ "img/dettagli/resonance/manifesto_digitale.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/resonance/manifesto_digitale.poster.webp",
+  "peso": 1521074
+ },
+ "img/dettagli/resonance/palette.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 17646
+ },
+ "img/dettagli/resonance/pieghevole.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/resonance/pieghevole.poster.webp",
+  "peso": 356073
+ },
+ "img/dettagli/resonance/rocce.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 69656
+ },
+ "img/dettagli/resonance/slide_trailer.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/resonance/slide_trailer.poster.webp",
+  "peso": 6058452
+ },
+ "img/dettagli/resonance/tipografia.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 27698
+ },
+ "img/dettagli/resonance/vario_logo.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/resonance/vario_logo.poster.webp",
+  "peso": 53534
+ },
+ "img/dettagli/spaziindecisi/EXH_mostra_.mp4": {
+  "w": 1400,
+  "h": 790,
+  "poster": "img/dettagli/spaziindecisi/EXH_mostra_.poster.webp",
+  "peso": 985934
+ },
+ "img/dettagli/spaziindecisi/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/spaziindecisi/copertina.poster.webp",
+  "peso": 1208346
+ },
+ "img/dettagli/spaziindecisi/foto.webp": {
+  "w": 731,
+  "h": 3840,
+  "peso": 176604
+ },
+ "img/dettagli/spaziindecisi/video2.mp4": {
+  "w": 1280,
+  "h": 720,
+  "poster": "img/dettagli/spaziindecisi/video2.poster.webp",
+  "peso": 841849
+ },
+ "img/dettagli/sulleondesbagliate/allestimento.webp": {
+  "w": 1920,
+  "h": 1217,
+  "peso": 186760
+ },
+ "img/dettagli/sulleondesbagliate/citazionepapa.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 44998
+ },
+ "img/dettagli/sulleondesbagliate/comunicazione1.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 329118
+ },
+ "img/dettagli/sulleondesbagliate/comunicazione2.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 299486
+ },
+ "img/dettagli/sulleondesbagliate/concept.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/sulleondesbagliate/concept.poster.webp",
+  "peso": 595122
+ },
+ "img/dettagli/sulleondesbagliate/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/sulleondesbagliate/copertina.poster.webp",
+  "peso": 1240144
+ },
+ "img/dettagli/sulleondesbagliate/entrata1.webp": {
+  "w": 1920,
+  "h": 724,
+  "peso": 82792
+ },
+ "img/dettagli/sulleondesbagliate/entrata2.webp": {
+  "w": 1920,
+  "h": 754,
+  "peso": 115002
+ },
+ "img/dettagli/sulleondesbagliate/exhibit.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 51570
+ },
+ "img/dettagli/sulleondesbagliate/experience journey.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 47970
+ },
+ "img/dettagli/sulleondesbagliate/foto.mp4": {
+  "w": 1600,
+  "h": 666,
+  "poster": "img/dettagli/sulleondesbagliate/foto.poster.webp",
+  "peso": 1204127
+ },
+ "img/dettagli/sulleondesbagliate/game.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/sulleondesbagliate/game.poster.webp",
+  "peso": 8982894
+ },
+ "img/dettagli/sulleondesbagliate/installazione.mp4": {
+  "w": 1600,
+  "h": 850,
+  "poster": "img/dettagli/sulleondesbagliate/installazione.poster.webp",
+  "peso": 21193387
+ },
+ "img/dettagli/sulleondesbagliate/interazione1.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 180270
+ },
+ "img/dettagli/sulleondesbagliate/manifesto.webp": {
+  "w": 1920,
+  "h": 724,
+  "peso": 48316
+ },
+ "img/dettagli/sulleondesbagliate/modello3d.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 115236
+ },
+ "img/dettagli/sulleondesbagliate/teaser.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/sulleondesbagliate/teaser.poster.webp",
+  "peso": 3813845
+ },
+ "img/dettagli/sulleondesbagliate/uscita villa.webp": {
+  "w": 1920,
+  "h": 1082,
+  "peso": 180604
+ },
+ "img/dettagli/sulleondesbagliate/vista villa.webp": {
+  "w": 1920,
+  "h": 1082,
+  "peso": 178406
+ },
+ "img/dettagli/synthesi/copertina.mp4": {
+  "w": 960,
+  "h": 1080,
+  "poster": "img/dettagli/synthesi/copertina.poster.webp",
+  "peso": 7303316
+ },
+ "img/dettagli/synthesi/dati_carotaggio.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/synthesi/dati_carotaggio.poster.webp",
+  "peso": 527132
+ },
+ "img/dettagli/synthesi/pad_dati.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/synthesi/pad_dati.poster.webp",
+  "peso": 452395
+ },
+ "img/dettagli/synthesi/programmi.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/synthesi/programmi.poster.webp",
+  "peso": 4209147
+ },
+ "img/dettagli/synthesi/sito.mp4": {
+  "w": 1600,
+  "h": 904,
+  "poster": "img/dettagli/synthesi/sito.poster.webp",
+  "peso": 11622263
+ },
+ "img/dettagli/synthesi/synthesi2.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 24456
+ },
+ "img/dettagli/synthesi/synthesi3.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 68510
+ },
+ "img/dettagli/synthesi/synthesi5.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 86996
+ },
+ "img/dettagli/synthesi/synthesi6.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 106626
+ },
+ "img/dettagli/synthesi/synthesi7.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 33708
+ },
+ "img/dettagli/synthesi/synthesi8.webp": {
+  "w": 1920,
+  "h": 1080,
+  "peso": 46054
+ },
+ "img/dettagli/synthesi/synthesi_video.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/synthesi/synthesi_video.poster.webp",
+  "peso": 9884869
+ },
+ "img/dettagli/synthesi/video_sonificazione.mp4": {
+  "w": 1600,
+  "h": 900,
+  "poster": "img/dettagli/synthesi/video_sonificazione.poster.webp",
+  "peso": 977791
+ },
+ "img/fab.webp": {
+  "w": 1920,
+  "h": 1280,
+  "peso": 28934
+ },
+ "img/img3.webp": {
+  "w": 1920,
+  "h": 1920,
+  "peso": 78866
+ },
+ "img/madeleine.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 6444
+ },
+ "img/omino/bici.webp": {
+  "w": 482,
+  "h": 368,
+  "peso": 16724
+ },
+ "img/omino/calcio.webp": {
+  "w": 407,
+  "h": 404,
+  "peso": 12128
+ },
+ "img/omino/circuito.webp": {
+  "w": 552,
+  "h": 443,
+  "peso": 44920
+ },
+ "img/omino/concerto.webp": {
+  "w": 306,
+  "h": 410,
+  "peso": 11898
+ },
+ "img/omino/dolomiti.webp": {
+  "w": 511,
+  "h": 684,
+  "peso": 41526
+ },
+ "img/omino/mandala.webp": {
+  "w": 405,
+  "h": 452,
+  "peso": 36440
+ },
+ "img/omino/mano.webp": {
+  "w": 307,
+  "h": 504,
+  "peso": 16350
+ },
+ "img/omino/mtb.webp": {
+  "w": 369,
+  "h": 494,
+  "peso": 56346
+ },
+ "img/omino/neve.webp": {
+  "w": 617,
+  "h": 347,
+  "peso": 31512
+ },
+ "img/omino/prototipo.webp": {
+  "w": 303,
+  "h": 405,
+  "peso": 17640
+ },
+ "img/omino/snowboard.webp": {
+  "w": 334,
+  "h": 447,
+  "peso": 13498
+ },
+ "img/omino/stampante-3d.webp": {
+  "w": 362,
+  "h": 486,
+  "peso": 13868
+ },
+ "img/omino/tempio.webp": {
+  "w": 427,
+  "h": 535,
+  "peso": 30742
+ },
+ "img/omino/tennis.webp": {
+  "w": 250,
+  "h": 446,
+  "peso": 12486
+ },
+ "img/omino/torrente.webp": {
+  "w": 390,
+  "h": 488,
+  "peso": 33394
+ },
+ "img/omino/trekking.webp": {
+  "w": 403,
+  "h": 539,
+  "peso": 29326
+ },
+ "img/omino/vespa.webp": {
+  "w": 352,
+  "h": 532,
+  "peso": 27518
+ },
+ "img/one-more-dee.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 82982
+ },
+ "img/prato.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 4420
+ },
+ "img/resonance.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 25282
+ },
+ "img/spazi-indecisi.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 18362
+ },
+ "img/sulle-onde-sbagliate.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 43908
+ },
+ "img/synthesi.webp": {
+  "w": 600,
+  "h": 600,
+  "peso": 21356
+ }
+}

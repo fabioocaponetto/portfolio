@@ -1,0 +1,173 @@
+# Pannello di gestione: https://fabioocaponetto.github.io/portfolio/admin/
+# Ogni salvataggio diventa un commit nel repository.
+backend:
+  name: github
+  repo: fabioocaponetto/portfolio
+  branch: main
+  commit_messages:
+    update: "Aggiorna {{collection}} “{{slug}}” dal CMS"
+    uploadMedia: "Carica “{{path}}” dal CMS"
+
+site_url: https://fabioocaponetto.github.io/portfolio/
+media_folder: img
+public_folder: img
+output:
+  json: { indent_size: 2 }
+
+# Le foto caricate vengono ridotte e convertite in webp dal browser
+media_libraries:
+  default:
+    config:
+      max_file_size: 50000000
+      slugify_filename: true
+      transformations:
+        raster_image: { format: webp, quality: 80, width: 1920, height: 3840 }
+
+collections:
+  - name: contenuti
+    label: Contenuti
+    files:
+      - name: progetti
+        label: Progetti
+        file: data/progetti.json
+        fields:
+          - name: progetti
+            label: Progetti
+            label_singular: Progetto
+            hint: Trascina per cambiare l'ordine nella griglia.
+            widget: list
+            collapsed: true
+            summary: "{{archiviato | ternary('[ARCHIVIATO] ', '')}}{{titolo}} ({{anno}})"
+            fields:
+              - { name: archiviato, label: Archiviato (nascosto dal sito), widget: boolean, default: false, required: false, hint: "Il progetto sparisce dalla griglia e la sua pagina non si apre più, ma qui resta tutto: spegni per ripubblicarlo." }
+              - { name: titolo, label: Titolo, widget: string }
+              - { name: slug, label: Indirizzo della pagina, widget: string, pattern: ["^[a-z0-9-]+$", "Solo lettere minuscole, numeri e trattini"], hint: "Es. sulle-onde-sbagliate. Non cambiarlo dopo la pubblicazione: i vecchi link smetterebbero di funzionare." }
+              - { name: anno, label: Anno, widget: number, value_type: int }
+              - { name: descrizione, label: Descrizione breve (griglia), widget: string }
+              - name: ambito
+                label: Ambito
+                widget: select
+                options:
+                  - { label: Product, value: product }
+                  - { label: Media, value: digital }
+                  - { label: Experience, value: exhibit }
+              - { name: anteprima, label: Anteprima quadrata (griglia), widget: image }
+              - { name: sottotitolo, label: Sottotitolo, widget: text }
+              - { name: link, label: Link al sito, widget: string, required: false }
+              - { name: crediti, label: Crediti, widget: text }
+              - { name: colore, label: Colore del titolo (sfondo), widget: color }
+              - { name: colore_testo, label: Colore del titolo (testo), widget: color }
+              - { name: copertina, label: Copertina, widget: file, hint: "Immagine o video mp4 (parte da solo, senza audio). Evita le GIF: pesano 10-20 volte di più." }
+              - name: contenuti
+                label: Contenuti della pagina
+                label_singular: Blocco
+                widget: list
+                collapsed: true
+                typeKey: tipo
+                types:
+                  - name: testo
+                    label: Testo
+                    widget: object
+                    summary: "{{testo | truncate(60)}}"
+                    fields:
+                      - { name: testo, label: Testo, widget: text }
+                  - name: immagine
+                    label: Immagine
+                    widget: object
+                    summary: "{{file}}"
+                    fields:
+                      - { name: file, label: Immagine, widget: file }
+                      - { name: alt, label: Descrizione per chi non vede l'immagine, widget: string, required: false }
+                      - { name: attaccata, label: Attaccata al blocco precedente, widget: boolean, default: false, required: false }
+                  - name: video
+                    label: Video
+                    widget: object
+                    summary: "{{file}}"
+                    fields:
+                      - { name: file, label: Video mp4, widget: file }
+                      - { name: controlli, label: Mostra i controlli (serve se ha l'audio), widget: boolean, default: false, required: false }
+                      - { name: attaccata, label: Attaccato al blocco precedente, widget: boolean, default: false, required: false }
+                  - name: vimeo
+                    label: Video Vimeo
+                    widget: object
+                    summary: "Vimeo {{id}}"
+                    fields:
+                      - { name: id, label: Numero del video, widget: string, hint: "Le cifre alla fine dell'indirizzo, es. 1084627854" }
+                      - { name: titolo, label: Titolo, widget: string, required: false }
+
+      - name: sito
+        label: Home, omino e contatti
+        file: data/sito.json
+        fields:
+          - name: home
+            label: Apertura
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ruolo, label: Ruolo e anno, widget: string }
+              - { name: titolo, label: Titolo, widget: string }
+              - { name: benvenuto, label: Testo di benvenuto, widget: text }
+              - { name: sfondo, label: Foto in bianco e nero, widget: image }
+              - { name: sfondo_colore, label: "Stessa foto a colori (appare sotto il mouse)", widget: image }
+          - name: omino
+            label: Scena dell'omino
+            widget: object
+            fields:
+              - name: foto
+                label: Foto
+                label_singular: Foto
+                hint: "Carica sempre la versione a colori: il bianco e nero lo crea il sito. Trascina per cambiare l'ordine."
+                widget: list
+                collapsed: true
+                summary: "{{titolo}}"
+                fields:
+                  - { name: immagine, label: Foto a colori, widget: image }
+                  - { name: titolo, label: Titolo, widget: string, required: false }
+                  - { name: altezza, label: Altezza (% dello schermo), widget: number, value_type: float, min: 10, max: 70, default: 45 }
+                  - { name: alto, label: Distanza dal bordo alto (%), widget: number, value_type: float, min: 5, max: 50, default: 12, hint: "La linea a terra è al 75%: altezza + distanza dovrebbero restare sotto 72." }
+                  - { name: distanza, label: Spazio dalla foto precedente (%), widget: number, value_type: float, min: -30, max: 60, default: -3, hint: "Valori negativi: le foto si sovrappongono." }
+                  - { name: livello, label: "Livello (0 = dietro, 3 = davanti)", widget: number, value_type: int, min: 0, max: 5, default: 0 }
+                  - { name: nuovo_gruppo, label: Inizia un nuovo gruppo (prima c'è un tratto di corsa), widget: boolean, default: false, required: false }
+              - { name: colore, label: Colore dell'omino, widget: color }
+              - { name: soglia, label: "Soglia del bianco e nero (0-100)", widget: number, value_type: int, min: 0, max: 100, default: 45, hint: "Più alta = più nero." }
+              - { name: musica, label: Musica (mp3), widget: file, media_folder: /sound, public_folder: sound }
+              - { name: crediti_musica, label: Crediti della musica, widget: text }
+          - name: contatti
+            label: Contatti
+            widget: object
+            collapsed: true
+            fields:
+              - { name: email, label: Email, widget: string }
+              - { name: telefono, label: Telefono, widget: string }
+              - name: link
+                label: Link
+                label_singular: Link
+                widget: list
+                summary: "{{nome}}"
+                fields:
+                  - { name: nome, label: Nome, widget: string }
+                  - { name: url, label: Indirizzo, widget: string }
+
+      - name: curriculum
+        label: Curriculum
+        file: data/curriculum.json
+        fields:
+          - { name: intestazione, label: Intestazione, widget: string }
+          - { name: foto, label: Foto, widget: image }
+          - { name: anagrafica, label: Dati anagrafici, widget: text }
+          - name: sezioni
+            label: Sezioni
+            label_singular: Sezione
+            widget: list
+            collapsed: true
+            summary: "{{titolo}}"
+            fields: &voce
+              - { name: titolo, label: Titolo, widget: string }
+              - { name: testo, label: Testo, widget: text }
+          - name: competenze
+            label: Competenze
+            label_singular: Gruppo
+            widget: list
+            collapsed: true
+            summary: "{{titolo}}"
+            fields: *voce

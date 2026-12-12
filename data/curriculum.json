@@ -1,0 +1,37 @@
+{
+  "intestazione": "CURRICULUM VITAE - © 2026",
+  "foto": "img/fab.webp",
+  "anagrafica": "FABIO\nCAPONETTO\n14-12-1999 - BOLOGNA (BO)\nVIVO A PRATO (59100),\nTOSCANA, ITALIA",
+  "sezioni": [
+    {
+      "titolo": "ESPERIENZE",
+      "testo": "Trovo soddisfacente il processo che precede ogni progetto, fisico o digitale. Ho una particolare attenzione per la prototipazione e per i processi che trasformano le idee in esperienze. Esploro materiali, spazi e dati per creare narrazioni guidate attraverso prodotti, exhibit, creative coding ed esperienze immersive.\n\n2017-2023 GDS srl\n→ 2018-2020 Baker Hughes\n→ 2020-2023 IMA S.P.A.\n\n2022-2023 Laboratorio Modelli e Prototipazione UNIFI [Internship]\n\n2025 Limiteazero [Internship]\n\n2026 - oggi MONOGRID SRL"
+    },
+    {
+      "titolo": "FORMAZIONE",
+      "testo": "2018-2023 Laurea triennale in Disegno Industriale [110L]\n→ Università degli Studi di Firenze\n\n2023-2026 Magistrale in Interaction and Experience Design [110L]\n→ Università degli Studi della Repubblica di San Marino"
+    },
+    {
+      "titolo": "RICONOSCIMENTI",
+      "testo": "OGGETTI DI CURA – con il progetto Madeleine [Set 2024]\n\"La cura è un'idea\" 31esima giornata mondiale dell’Alzheimer - Cinema Teatro Concordia, San Marino.\nPresentazione dei prototipi interattivi progettati per migliorare la qualità della vita delle persone con demenza e dei loro caregiver."
+    }
+  ],
+  "competenze": [
+    {
+      "titolo": "GRAPHIC AND MOTION",
+      "testo": "Figma\nAbode \nAfter Effects\nRive\nDaVinci Resolve\nAI Generation\nTouchDesigner"
+    },
+    {
+      "titolo": "MODELLING AND RENDERING",
+      "testo": "Fusion 360\nBlender\nArduino"
+    },
+    {
+      "titolo": "PROTOTYPING",
+      "testo": "VibeCoding\nArduino\n3D Printing\nDIY"
+    },
+    {
+      "titolo": "DATA VIZ",
+      "testo": "Mapbox GL JS\nFlourish\nRAWGraph\nFoursquare Studio\nSpreadsheet and Excel"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "home": {
+    "ruolo": "INTERACTION DESIGNER - © 2025",
+    "titolo": "ARCHIVIO PROGETTI",
+    "benvenuto": "CIAO, BENVENUTO NEL MIO ARCHIVIO DIGITALE.",
+    "sfondo": "img/IMG_0401.webp",
+    "sfondo_colore": "img/IMG_0401_col.webp"
+  },
+  "omino": {
+    "foto": [
+      {
+        "immagine": "img/omino/torrente.webp",
+        "titolo": "torrente",
+        "altezza": 45.6,
+        "alto": 10,
+        "distanza": 0,
+        "livello": 0,
+        "nuovo_gruppo": true
+      },
+      {
+        "immagine": "img/omino/calcio.webp",
+        "titolo": "calcio",
+        "altezza": 37.8,
+        "alto": 31.7,
+        "distanza": -13.9,
+        "livello": 3,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/mano.webp",
+        "titolo": "mano",
+        "altezza": 47,
+        "alto": 6.5,
+        "distanza": -3.9,
+        "livello": 2,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/circuito.webp",
+        "titolo": "circuito",
+        "altezza": 41.4,
+        "alto": 25.5,
+        "distanza": -6.6,
+        "livello": 1,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/vespa.webp",
+        "titolo": "vespa",
+        "altezza": 49.6,
+        "alto": 8.7,
+        "distanza": -8.3,
+        "livello": 0,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/mtb.webp",
+        "titolo": "mtb",
+        "altezza": 46.1,
+        "alto": 6.5,
+        "distanza": 0,
+        "livello": 1,
+        "nuovo_gruppo": true
+      },
+      {
+        "immagine": "img/omino/mandala.webp",
+        "titolo": "mandala",
+        "altezza": 42.2,
+        "alto": 24.4,
+        "distanza": -8.7,
+        "livello": 0,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/bici.webp",
+        "titolo": "bici",
+        "altezza": 34.4,
+        "alto": 8.1,
+        "distanza": -11,
+        "livello": 1,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/concerto.webp",
+        "titolo": "concerto",
+        "altezza": 38.3,
+        "alto": 26.3,
+        "distanza": -7.1,
+        "livello": 2,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/dolomiti.webp",
+        "titolo": "dolomiti",
+        "altezza": 63.7,
+        "alto": 6.5,
+        "distanza": -8.1,
+        "livello": 0,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/stampante-3d.webp",
+        "titolo": "stampante 3d",
+        "altezza": 45.4,
+        "alto": 14.2,
+        "distanza": -4.3,
+        "livello": 1,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/tempio.webp",
+        "titolo": "tempio",
+        "altezza": 49.9,
+        "alto": 6.5,
+        "distanza": 0,
+        "livello": 0,
+        "nuovo_gruppo": true
+      },
+      {
+        "immagine": "img/omino/tennis.webp",
+        "titolo": "tennis",
+        "altezza": 41.7,
+        "alto": 29.1,
+        "distanza": -4.7,
+        "livello": 1,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/snowboard.webp",
+        "titolo": "snowboard",
+        "altezza": 41.8,
+        "alto": 10.6,
+        "distanza": -5,
+        "livello": 2,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/neve.webp",
+        "titolo": "neve",
+        "altezza": 32.5,
+        "alto": 34.6,
+        "distanza": -8.4,
+        "livello": 0,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/trekking.webp",
+        "titolo": "trekking",
+        "altezza": 50.3,
+        "alto": 9.5,
+        "distanza": -16,
+        "livello": 1,
+        "nuovo_gruppo": false
+      },
+      {
+        "immagine": "img/omino/prototipo.webp",
+        "titolo": "prototipo",
+        "altezza": 37.9,
+        "alto": 26.4,
+        "distanza": -4.7,
+        "livello": 2,
+        "nuovo_gruppo": false
+      }
+    ],
+    "colore": "#0650b4",
+    "soglia": 45,
+    "musica": "sound/musica_hobbies.mp3",
+    "crediti_musica": "Musica: “Wide Open” dei The Chemical Brothers - 2015.\nThis is a non-commercial project. Music is used for educational/portfolio purposes only."
+  },
+  "contatti": {
+    "email": "FABIOOCAPONETTO@GMAIL.COM",
+    "telefono": "+39 3342335745",
+    "link": [
+      {
+        "nome": "INSTAGRAM",
+        "url": "https://www.instagram.com/fabioocaponetto/"
+      },
+      {
+        "nome": "GIT-HUB",
+        "url": "https://github.com/fabioocaponetto"
+      },
+      {
+        "nome": "LINKEDIN",
+        "url": "https://www.linkedin.com/in/fabio-caponetto-39175736b/"
+      }
+    ]
+  }
+}
