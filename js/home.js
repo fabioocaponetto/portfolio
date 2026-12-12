@@ -37,20 +37,67 @@ function creaHome({ home }) {
   const colore = $('home-colore');
   colore.src = url(home.sfondo_colore);
 
-  // Il riquadro a colori segue il puntatore (un solo aggiornamento per fotogramma)
-  const box = $('home');
-  let x, y, inCoda = false;
-  box.addEventListener('pointermove', e => {
-    x = e.clientX; y = e.clientY - box.getBoundingClientRect().top;
-    if (inCoda) return;
-    inCoda = true;
-    requestAnimationFrame(() => {
-      inCoda = false;
-      const w = box.clientWidth, h = box.clientHeight;
-      colore.style.animation = 'none';
-      colore.style.clipPath = `inset(${y / 2}px ${Math.max(0, w - x - 200)}px ${Math.max(0, h - y - 200)}px ${x / 2}px)`;
-    });
-  }, { passive: true });
+  muoviRiquadro($('home'), colore);
+}
+
+/* Il riquadro a colori segue il mouse. Senza mouse vaga piano da solo, a caso,
+   e quando si tocca lo schermo scivola fino al dito. */
+function muoviRiquadro(box, colore) {
+  const senzaMouse = matchMedia('(hover: none), (pointer: coarse)').matches;
+  const fermo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const LENTO = .45, RAPIDO = 5.5, SOSTA = 2000;   // prontezza della molla; attesa dopo il tocco (ms)
+  let w = box.clientWidth, h = box.clientHeight;
+  let x = w * .4, y = h * .35, vx = 0, vy = 0, mx = x, my = y;   // posizione, velocita', meta
+  let prontezza = LENTO, toccato = -Infinity, dito = false, prima = 0, inCoda = false, visibile = false;
+
+  const disegna = () => {
+    colore.style.clipPath = `inset(${y / 2}px ${Math.max(0, w - x - 200)}px ${Math.max(0, h - y - 200)}px ${x / 2}px)`;
+  };
+  const nuovaMeta = () => {
+    do { mx = w * (.05 + Math.random() * .9); my = h * (.05 + Math.random() * .8); }
+    while (Math.hypot((mx - x) / w, (my - y) / h) < .35);   // sempre abbastanza lontana da vedersi
+  };
+  // molla senza rimbalzo: parte e arriva dolcemente anche se la meta cambia a meta' strada
+  const ciclo = t => {
+    if (!visibile) return;
+    const dt = Math.min(.05, (t - prima) / 1000);
+    prima = t;
+    const vaga = !dito && t - toccato > SOSTA;
+    if (vaga && Math.hypot(mx - x, my - y) < 40) nuovaMeta();
+    prontezza = vaga ? LENTO : prontezza + (RAPIDO - prontezza) * Math.min(1, dt * 8);   // al tocco accelera, poi riparte piano
+    vx += (prontezza * prontezza * (mx - x) - 2 * prontezza * vx) * dt;
+    vy += (prontezza * prontezza * (my - y) - 2 * prontezza * vy) * dt;
+    x += vx * dt; y += vy * dt;
+    disegna();
+    requestAnimationFrame(ciclo);
+  };
+
+  const punta = e => {
+    const px = e.clientX, py = e.clientY - box.getBoundingClientRect().top;
+    if (!senzaMouse || fermo) {   // subito, un solo aggiornamento per fotogramma
+      x = mx = px; y = my = py;
+      if (!inCoda) { inCoda = true; requestAnimationFrame(() => { inCoda = false; w = box.clientWidth; h = box.clientHeight; disegna(); }); }
+    } else { mx = px; my = py; toccato = performance.now(); }
+  };
+  box.addEventListener('pointermove', punta, { passive: true });
+  if (!senzaMouse) return;
+
+  box.addEventListener('pointerdown', e => { dito = true; punta(e); }, { passive: true });
+  for (const tipo of ['pointerup', 'pointercancel']) addEventListener(tipo, () => { dito = false; });
+  new ResizeObserver(() => {
+    const pw = w, ph = h;
+    w = box.clientWidth; h = box.clientHeight;
+    if (pw && ph) { x *= w / pw; mx *= w / pw; y *= h / ph; my *= h / ph; }
+    disegna();
+  }).observe(box);
+  disegna();
+  if (fermo) return;
+  nuovaMeta();
+  new IntersectionObserver(([e]) => {
+    const era = visibile;
+    visibile = e.isIntersecting;
+    if (visibile && !era) { prima = performance.now(); requestAnimationFrame(ciclo); }
+  }).observe(box);
 }
 
 /* ---------- nome della sezione nell'intestazione ---------- */
